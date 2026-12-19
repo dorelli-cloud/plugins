@@ -13,7 +13,7 @@
     {
       "name": "dorelli",
       "source": "./dorelli",
-      "description": "Put a static site or a Node app online on Dorelli Cloud: one command, on <name>.dorelli.cloud within a minute, with an MCP server and a skill for deploying.",
+      "description": "Put a static site or a Node app online with DIR Hosting, which runs on Dorelli Cloud: one command, on <name>.dorelli.cloud within a minute, with an MCP server and a skill for deploying.",
       "version": "0.2.1",
       "author": { "name": "Dorelli Cloud", "url": "https://dorelli.cloud" },
       "homepage": "https://dorelli.cloud/deploy",

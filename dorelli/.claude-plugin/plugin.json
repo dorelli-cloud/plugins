@@ -1,6 +1,6 @@
 {
   "name": "dorelli",
-  "description": "Put a static site or a Node app online on Dorelli Cloud (dorelli.cloud): one command, live within a minute, in the Netherlands. Skill, MCP server and a /dorelli command.",
+  "description": "Put a static site or a Node app online with DIR Hosting, which runs on Dorelli Cloud (dorelli.cloud): one command, live within a minute, in the Netherlands. Skill, MCP server and a /dorelli command.",
   "version": "0.2.1",
   "author": { "name": "Dorelli Cloud", "email": "support@dorelli.cloud", "url": "https://dorelli.cloud" },
   "homepage": "https://dorelli.cloud/deploy",

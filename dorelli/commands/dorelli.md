@@ -1,9 +1,10 @@
 ---
-description: Put the site in this folder online on Dorelli Cloud, or update the existing site.
+description: Put the site in this folder online with DIR Hosting, or update the existing site.
 argument-hint: (optional) email address for the management link
 ---
 
-Put the site in the current folder online on Dorelli Cloud with the skill
+Put the site in the current folder online with DIR Hosting (it runs on
+Dorelli Cloud, hence the addresses on dorelli.cloud) with the skill
 `dorelli-deploy`. If there is already a `.dorelli.json`, update that same
 site. If no email address is known and "$ARGUMENTS" has none, ask the user
 for it; never make one up.

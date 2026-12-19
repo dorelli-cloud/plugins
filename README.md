@@ -1,7 +1,9 @@
 # Dorelli Cloud plugins for Claude Code
 
-One plugin, `dorelli`: put a website or app built with AI online on
-[Dorelli Cloud](https://dorelli.cloud), in the Netherlands, within a minute.
+One plugin, `dorelli`: put a website or app built with AI online with
+[DIR Hosting](https://dirhosting.nl), in the Netherlands, within a minute.
+DIR Hosting runs on [Dorelli Cloud](https://dorelli.cloud); that is why the
+plugin, the commands and the addresses keep that name.
 
 ```
 /plugin marketplace add dorelli-cloud/plugins
