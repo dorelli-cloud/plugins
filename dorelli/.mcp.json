@@ -2,7 +2,7 @@
   "mcpServers": {
     "dorelli": {
       "command": "npx",
-      "args": ["-y", "github:dorelli-cloud/cli", "mcp"],
+      "args": ["-y", "https://codeload.github.com/dorelli-cloud/cli/tar.gz/076a12456377be3f03639a6f63f7a30dd80b1429", "mcp"],
       "env": { "DORELLI_API": "https://dirhosting.nl" }
     }
   }
